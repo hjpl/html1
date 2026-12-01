@@ -3,15 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <title>Ensimmäinen sivuni muokattuna</title>
+    <script src="script.js" defer></script>
+    <style>
+        body {
+            background-color: #e3f2fd;
+            color: #0d47a1;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: #1565c0;
+        }
+
+        #welcome-text {
+            background-color: #bbdefb;
+            color: #0d47a1;
+            padding: 12px;
+        }
+
+        #color-button {
+            background-color: #1976d2;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            padding: 10px 16px;
+            cursor: pointer;
+        }
+
+        #color-button:hover {
+            background-color: #0d47a1;
+        }
+    </style>
 </head>
 <body>
     <h1>Tervetuloa!</h1>
 
-    <p style="background-color: rgb(214, 27, 27);">Tämä on minun ensimmäinen verkkosivuni. Ja muutin sitä nyt</p>
-    function changeBackgroundColor() {
-        var paragraph = document.querySelector('p');
-        paragraph.style.backgroundColor = 'rgb(27, 214, 27)';
-    }
-    
+    <p id="welcome-text">Tämä on minun ensimmäinen verkkosivuni. Ja muutin sitä nyt</p>
+    <button id="color-button" type="button">Vaihda siniseksi</button>
+
 </body>
 </html>
